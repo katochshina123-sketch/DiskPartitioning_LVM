@@ -1,0 +1,495 @@
+    1  sudo apt install open-vm-tools
+    2  cat /proc/cpuinfo | head
+    3  cat /proc/meminfo | -n 30 head
+    4  cat /proc/meminfo | head
+    5  echo $SHELL
+    6  bash --version
+    7  python --version
+    8  cat /etc/shells
+    9  ps -p $$
+   10  whoami
+   11  pwd
+   12  date
+   13  hostname
+   14  uname -a
+   15  pwd ; date
+   16  mkdir ShellLab && cd ShellLab
+   17  cd /wrongdirectory || eco "not found'
+   18  cd /wrongdirectory || eco "not found"
+   19  owd
+   20  pwd
+   21  cd ~/Desktop
+   22  cd/wrongdirectory || echo "not found"
+   23  cd ~/Desktop || echo "not found"
+   24  history 
+   25  pwd ; cd /ShellLab ; cd /wrongdirectory ; eco "found" ; whoami
+   26  cd /wrongdirectory && echo "found"
+   27  pwd ; cd /ShellLab ; cd /wrongdirectory ; echo "found" ; whoami
+   28  mkdir -p ~/day1 /filelab
+   29  mkdir-p ~/day1 /filelab
+   30  mkdir -p ~/day1
+   31  mkdir -p ~/day1 /filelab
+   32  mkdir -p ~/linuxtrainig /day1 /filelab
+   33  mkdir -p ~/linuxtrainig/day1/filelab
+   34  touch student.txt notes.txt report.txt script.sh data.csv
+   35  pwd
+   36  mkdir -p ~/linuxtrainig/day1/filelab
+   37  cd ~/linuxtraining/day1/filelab
+   38  mkdir -p ~/linuxtraining/day1/filelab
+   39  cd ~/linuxtraining/day1/filelab
+   40  touch student.txt notes.txt report.txt script.sh data.csv
+   41  mkdir documents scripts logs
+   42  ls
+   43  ls -a
+   44  ls -lh
+   45  ls -R
+   46  ls -i
+   47  touch .secretfile
+   48  ls
+   49  ls -a
+   50  ls -i
+   51  cd ~/Desktop\
+   52  ls -l
+   53  pwd
+   54  cd /new
+   55  cd /linux training
+   56  cd/linuxtraining
+   57  cd ~/new
+   58  cd /linuxtraining
+   59  cd ~/linuxtraning/day1/filelab
+   60  cd ~/linuxtraining/day1/filelab
+   61  ls -l
+   62  pwd
+   63  cd ~/linuxtraning/day1/permissionlab
+   64  mkdir -p ~/linuxtraning/day1/permissionlab
+   65  cd ~/linuxtraning/day1/permissionlab
+   66  touch confidential.txt public.txt script.sh
+   67  ls -l
+   68  chmod 600 confidential.txt ; chmod 644 public.txt ; chmod 755 script.sh
+   69  ls -l
+   70  chmod u+x script.sh ; chmod g-w public.txt ; chmod o-r publix.txt 
+   71  chmod u+x script.sh ; chmod g-w public.txt ; chmod o-r public.txt
+   72  ls -l
+   73  sudo chown labuser confidential.txt
+   74  sudo adduser labuser
+   75  sudo chown labuser confidential.txt
+   76  ls -l
+   77  sudo groupadd securityteam ; sudo chown :securityteam public.txt ; ls-l
+   78  sudo groupadd securityteam ; sudo chown :securityteam public.txt
+   79  sudo chown :securityteam public.txt
+   80  ls -l
+   81  find public
+   82  find public.txt
+   83  whereis public.txt
+   84  find linuxtraining
+   85  cd ~/Desktop
+   86  find linuxtraining
+   87  cd ~/linuxtraining
+   88  find linuxtraining
+   89  find public.txt
+   90  find .-name public.txt
+   91  find . - public.txt
+   92  whereis . - public.txt
+   93  which . - pub;ic.txt
+   94  which . - public.txt
+   95  ls
+   96  find . - name "public.txt"
+   97  find . -name "confidential.txt"
+   98  cd ~/Desktop
+   99  find .-name "confidential.txt"
+  100  find . -name "linuctraining"
+  101  cd ~/linuxtraining
+  102  find . -name "day1"
+  103  locate data.csv
+  104  sudo apt install plocate
+  105  locate data.csv
+  106  ip addr
+  107  ping 192.168.132.129
+  108  ping -c 4 google.com
+  109  ping -c 192.168.132.129
+  110  ping -c 4  192.168.132.129
+  111  sudo apt update
+  112  sudo apt install openssh-client
+  113  ssh shina-katoch@192.168.132.129
+  114  ssh ubuntu@192.168.132.129
+  115  ssh ubuntu@192.168.132.128
+  116  sudo systemctl status ssh
+  117  ssh ubuntu@192.168.132.129
+  118  echo "transferred from u1" > transfer_test.txt 
+  119  scp transfer_test.txt ubuntu@192.168.132.129:~/
+  120  scp -O transfer_test.txt ubuntu@192.168.132.129:~/
+  121  exit
+  122  mkdir -p ~/linuxtraining/day2/greplab
+  123  cd ~/linuxtraining/day2/greplab
+  124  nano security.log
+  125  pwd
+  126  cat security.log
+  127  grep "error" security.log
+  128  grep -n "error" security.log
+  129  grep -i "ERRor" security.log
+  130  grep -v "error" security.log
+  131  grep -c "error" security.log
+  132  grep "123" security.log
+  133  grep "[0-9]" security.log
+  134  grep -iv "eRRor" security.log
+  135  grep -icv "Error" secuity.log
+  136  grep -icv "Error" security.log
+  137  grep "error" security.log | wc -l
+  138  nano security.log
+  139  grep "error" security.log | wc -l
+  140  grep "error" security.log | head -2
+  141  grep "error" security.log | head -1
+  142  grep "error" security.log | sort
+  143  exit
+  144  cd ~/Desktop
+  145  find ~/linuxtraining/day1/searchlab-name"report.txt"
+  146  cd ~/find ~/linuxtraining/day1
+  147  cd ~/linuxtraining/day1
+  148  find ~/linuxtraining/day1
+  149  find ~/linuxtraining/day1/searchlab
+  150  mkdir ~/linuxtraining/day1/searchlab
+  151  cd ~/linuxtraining/day1/searchlab
+  152  linuxtraining/day1/searchlab
+  153  find ~/linuxtraining/day1/searchlab-name"report.txt"
+  154  cd ~/linuxtraining/day1
+  155  find ~/linuxtraining/day1 -name "report.txt"
+  156  find ~/linuxtraining/day1 -name "*.txt"
+  157  mkdir -p ~/linuxtraining
+  158  mkdir -p ~/linuxtraining/day1/filelab
+  159  cd /linuxtraining
+  160  cd ~/linuxtraining\
+  161  ls *.txt
+  162  ls * .txt
+  163  cd ~/linuxtraining/day1/filelab
+  164  ls *.txt
+  165  ls *s
+  166  ls *.sh
+  167  ls file ?.txt
+  168  ls ?????.txt
+  169  ls [notes]
+  170  ls file[notes].txt
+  171  ls file[no].txt
+  172  ls [nr]*.txt
+  173  ls file[n].txt
+  174  ls file[a].txt
+  175  ls [abc]*.txt
+  176  ls [abc]*.csv
+  177  ls[abcd]*.csv
+  178  ls [abcd]*.csv
+  179  ls file[!o].txt
+  180  ls [!o]*.txt
+  181  echo "linux redirection practice">message.txt
+  182  cat message.txt
+  183  echo "data rewritten">message.txt
+  184  cat message.txt
+  185  nano file1.txt
+  186  cat file1.txt
+  187  echo "new addition hello">>message.txt
+  188  cat message.txt
+  189  ls /directorynot 2>message.txt 
+  190  cat message.txt
+  191  hello <message.txt
+  192  cat <messages.txt
+  193  cat <message.txt
+  194  wc -l<message.txt
+  195  ls /wrong &>message.txt
+  196  cat message.txt
+  197  ls notes.txt /wrong &>both.txt
+  198  cat both.txt
+  199  mkdir -p ~/linuxtraining/day2/comparelab
+  200  cd ~/linuxtraining/day2/comparelab
+  201  cat>config_v1.ttxt<'EOF'
+  202  cat>config_v1.txt<'EOF'
+  203  ls
+  204  cat>config_v1.txt<<'EOF'
+  205  Server Name : linux server
+  206  IP address: 192.234.21
+  207  Port: 22
+  208  Service: SOH
+  209  EOF
+  210  cat>config_v2.txt<<'EOF'
+  211  > Server Name : linux server
+  212  > IP address: 192.000.000
+  213  Port: 22
+  214  > Service: SOH
+  215  > EOF
+  216  EOF
+  217  cat>config_v2.txt<<'EOF'
+  218  Server Name : linux server
+  219  > IP address: 192.000.000
+  220  > Port: 22
+  221  > Service: SOH
+  222  > EOF
+  223  EOF
+  224  diff config_v1 config_v2
+  225  diff config_v1.txt config_v2.txt
+  226  cmp diff config_v1.txt config_v2.txt
+  227  cat>config_v2.txt<<'EOF'
+  228  Server Name : linux server
+  229  > IP address: 192.000.000
+  230  > Port: 22
+  231  > Service: SOH
+  232  EOF
+  233  diff config_v1.txt config_v2.txt
+  234  cat>config_v2.txt<<'EOF'
+  235  Server Name :
+  236  EOF
+  237  cat>config_v2.txt<<'EOF'
+  238  Server Name : linux server 
+  239  IP address: 192.000.000
+  240  Port: 24
+  241  Service: SOH
+  242  EOF
+  243  diff config_v1.txt config_v2.txt
+  244  #
+  245  cat>config_v2.txt<<'EOF'
+  246  Server Name : linux server
+  247  IP address:192.000.000
+  248  Port: 22
+  249  Service: SOH
+  250  EOF
+  251  diff config_v1.txt config_v2.txt
+  252  diff -u config_v1 config_v2
+  253  diff -u config_v1.txt config_v2.txt
+  254  cp config_v1.txt config_v2.txt
+  255  ls
+  256  diff -s config_v1.txt config_v2.txt
+  257  cmp config_v1.txt config_v2.txt
+  258  cmp -l config_v1.txt config_v2.txt
+  259  ip addr
+  260  sudo systemctl start ssh
+  261  sudo systemctl enable ssh
+  262  sudo apt update && sudo apt install -y openssh-server
+  263  sudo systemctl status ssh
+  264  ping -c 3 8.8.8.8
+  265  ping -c 3 archive.ubuntu.com
+  266  ip a
+  267  ip route
+  268  sudo dhclient -v
+  269  alias searchlab = 'cd ~/linuxtraining/day1/searchlab'
+  270  alias searchlab='cd ~/linuxtraining/day1/searchlab'
+  271  searchlab
+  272  unalias searchlab
+  273  searchlab
+  274  nano ~/.bashrc
+  275  source ~/.bashrc
+  276  cd ~/Desktop
+  277  searchlab
+  278  cd ~/Desktop
+  279  sudo apt instal ssh
+  280  sudo apt install ssh
+  281  sudo systemctl enable ssh
+  282  ip addr
+  283  scp security.log shina@192.168.2.132:/Home/linuxtraining/day2/greplab
+  284  alias pp= 'pwd'
+  285  scp ~/Downloads/video.mp4 shina@192.168.2.132:/home/shina
+  286  scp ~/Downloads/video.mp4 pranjalmehta@10.0.2.15:/home/pranjalmehta
+  287  scp ~/Downloads/video.mp4 shina@192.168.2.132:/hoa
+  288  scp ~/Downloads/video.mp4 pranjalmehta@10.0.2.15:/home/pranjalmehta
+  289  exit
+  290  scp security.log shina@192.168.2.132:/Home/linuxtraining/day2/greplab
+  291  ping 192.168.2.132
+  292  scp security.log shina@192.168.2.132:/Home/linuxtraining/day2/greplab
+  293  ssh shina@192.168.2.132
+  294  sudo systemctl status ssh
+  295  sudo systemctl enable ssh
+  296  sudo systemctl status ssh
+  297  sudo systemctl start ssh
+  298  sudo systemctl enable ssh
+  299  sudo systemctl status ssh
+  300  scp security.log shina@192.168.2.132:/Home/linuxtraining/day2/greplab
+  301  ssh shina@192.168.2.132
+  302  scp ~/linuxtraining/day2/greplab/security.log shina@192.168.2.132:/home/shina/
+  303  echo $PS1
+  304  PS1="linux-training $"
+  305  pwd
+  306  echo $PS1
+  307  pwd
+  308  scp ~/linuxtraining shina@192.168.2.132:/home/shina/
+  309  scp -r ~/linuxtraining shina@192.168.2.132:/home/shina/
+  310  scp ~/downloads/video.mp4 shina@192.168.2.132:/home/shina/
+  311  $scp ~/home/downloads/video.mp4 shina@192.168.2.132:/home/shina/
+  312  $scp ~Home/Downloads/video.mp4 shina@192.168.2.132:/home/shina/
+  313  $scp ~/Downloads/video.mp4 shina@192.168.2.132:/home/shina/
+  314  scp ~/Downloads/video.mp4 pranjalmehta@10.0.2.15:/home/pranjalmehta
+  315  scp ~/Downloads/video.mp4 pranjalmehta@10.0.2.15:/home/pranjalmehta/
+  316  ssh pranjalmehta@10.0.2.15
+  317  echo $HOME
+  318  echo $USER
+  319  echo $SHELL
+  320  echo $PATH
+  321  env | grep HOME
+  322  env
+  323  export training_dir=~/linuxtraining/day1/searchlab
+  324  echo $training_dir
+  325  cd "$training_dir"
+  326  ls
+  327  cat "training
+  328  cat "$training_dir/logs/security.log"
+  329  cat "$training_dir/day1/logs/security.log"
+  330  cat "$training_dir/day1/greplab/security.log"
+  331  cat "$training_dir/day2/greplab/security.log"
+  332  cat ~/linuxtraining/day2/greplab/security.log
+  333  echo $training_dir
+  334  unset training_dir
+  335  echo $training_dir
+  336  ps
+  337  ps aux
+  338  ps aux | grep ssh
+  339  ps aux | grep spawner
+  340  ps aux | grep shina
+  341  jobs
+  342  sleep 300
+  343  sleep 300&
+  344  jobs
+  345  bg
+  346  fg
+  347  ps
+  348  ps aux
+  349  kill 13195
+  350  kill %1
+  351  kill 351
+  352  kill 13169
+  353  ps aux | grep bin
+  354  kill 11360
+  355  ps aux | grep 11360
+  356  crontab -e
+  357  crontab -l
+  358  cat ~/cron_test.log
+  359  crontab -e
+  360  crontab -l
+  361  crontab -e
+  362  cat ~/cron_test.log
+  363  cat ~/usr/bin/logger
+  364  crontab -e
+  365  cat ~/cron_test2.log
+  366  crontab -l
+  367  cd ~/desktop
+  368  cd ~/Desktop
+  369  pstree -p
+  370  sudo su
+  371  sudo su
+  372  sudo journalctl
+  373  sudo journalctl -u ssh
+  374  sudo journalctl -u ssh -b
+  375  sudo journalctl -b -1
+  376  sudo journalctl -p err
+  377  sudo apt update
+  378  sudo apt install -y open-vm-tools open-vm-tools-desktop
+  379  lsblk
+  380  df -h
+  381  sudo fdisk -l
+  382  du -sh /linuxtraining
+  383  du -sh /home
+  384  du -h /home
+  385  du -sh /var/log
+  386  sudo su
+  387  sudo su
+  388  lsblk
+  389  sudo su
+  390  lsblk
+  391  sudo su
+  392  lsblk
+  393  sudo su
+  394  lsblk
+  395  sudo su
+  396  lsblk
+  397  sudo su
+  398  lsblk
+  399  sudo su
+  400  lsblk
+  401  wipefs -a /dev/nvme0n1
+  402  sudo su
+  403  lsblk
+  404  sudo su
+  405  lsblk
+  406  sudo su
+  407  lsblk
+  408  sudo su
+  409  nano user_mgmt.sh
+  410  [200~cp ~/Desktop/user_management_project.zip /mnt/hgfs/~
+  411  cp ~/Desktop/user_management_project.zip /mnt/hgfs/
+  412  ls -la /mnt/hgfs
+  413  s -la
+  414  ls -la
+  415  cd ~/Desktop/user_management_project.zip 
+  416  sudo sm
+  417  nano
+  418  sudo ./user_mgmt.sh~
+  419  lsblk
+  420  sudo fdisk -l
+  421  sudo fdisk /dev/sdb
+  422  lsblk -e 7
+  423  sudo fdisk /dev/nvme0n2
+  424  lsblk -e 7
+  425  sudo apt install lvm2 -y
+  426  sudo pvcreate /dev/nvme0n2p1 /dev/nvme0n2p2
+  427  sudo pvs
+  428  sudo vgcreate myvg /dev/nvme0n2p1 /dev/nvme0n2p2
+  429  sudo vgs
+  430  [200~sudo lvcreate -L 1G -n lv_data myvg
+  431  sudo lvcreate -L 1G -n lv_data myvg
+  432  sudo lvs
+  433  sudo mkfs.ext4 /dev/myvg/lv_data
+  434  sudo mkdir /mnt/data
+  435  sudo mount /dev/myvg/lv_data /mnt/data
+  436  df -h /mnt/data
+  437  echo '/dev/myvg/lv_data /mnt/data ext4 defaults 0 2' | sudo tee -a /etc/fstab
+  438  sudo mount -a
+  439  echo "Important data" | sudo tee /mnt/data/test.txt
+  440  sudo dd if=/dev/urandom of=/mnt/data/bigfile bs=1M count=100
+  441  sudo md5sum /mnt/data/bigfile | sudo tee /root/checksum.txt
+  442  sudo cat /root/checksum.txt
+  443  sudo pvs
+  444  sudo vgs
+  445  sudo lvs
+  446  df -h /mnt/data
+  447  lsblk -e 7
+  448  sudo lvextend -L +500M /dev/myvg/lv_data
+  449  sudo resize2fs /dev/myvg/lv_data
+  450  df -h /mnt/data
+  451  sudo lvextend -L +500M /dev/myvg/lv_data
+  452  sudo lvs
+  453  sudo resize2fs /dev/myvg/lv_data
+  454  df -h /mnt/data
+  455  md5sum /mnt/data/bigfile
+  456  [200~sudo umount /mnt/data
+  457  sudo e2fsck -f /dev/myvg/lv_data
+  458  sudo umount /mnt/data
+  459  sudo e2fsck -f /dev/myvg/lv_data
+  460  sudo resize2fs /dev/myvg/lv_data 800M
+  461  sudo lvreduce -L 800M /dev/myvg/lv_data
+  462  sudo mount /dev/myvg/lv_data /mnt/data
+  463  df -h /mnt/data
+  464  sudo lvs
+  465  md5sum /mnt/data/bigfile
+  466  sudo pvcreate /dev/nvme0n3
+  467  sudo vgextend myvg /dev/nvme0n3
+  468  sudo vgs
+  469  sudo pvs
+  470  sudo lvextend -r -l +100%FREE /dev/myvg/lv_data
+  471  df -h /mnt/data
+  472  sudo lvextend -r -L 1.5G /dev/myvg/lv_data
+  473  [200~sudo pvmove /dev/nvme0n2p1~
+  474  sudo pvmove /dev/nvme0n2p1
+  475  [200~sudo umount /mnt/data
+  476  sudo e2fsck -f /dev/myvg/lv_data
+  477  sudo umount /mnt/data
+  478  sudo e2fsck -f /dev/myvg/lv_data
+  479  sudo resize2fs /dev/myvg/lv_data 1500M
+  480  sudo lvreduce -L 1500M /dev/myvg/lv_data
+  481  sudo mount /dev/myvg/lv_data /mnt/data
+  482  sudo lvs
+  483  sudo pvs -o+pv_used
+  484  df -h /mnt/data
+  485  md5sum /mnt/data/bigfile
+  486  sudo pvmove /dev/nvme0n2p1 /dev/nvme0n3
+  487  sudo pvs -o+pv_used
+  488  sudo vgreduce myvg /dev/nvme0n2p1
+  489  sudo pvremove /dev/nvme0n2p1
+  490  sudo pvs
+  491  md5sum /mnt/data/bigfile
+  492  cat /root/checksum.txt
+  493  cat /mnt/data/test.txt
+  494  df -h /mnt/data
+  495  history > ~/project4_commands.txt
